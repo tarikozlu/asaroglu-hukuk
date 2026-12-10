@@ -1,0 +1,9 @@
+# Tasarım denetim çıktıları (yayına gitmez)
+.taste-skill/
+
+# Yerel sunucu başlatıcı
+Baslat.command
+
+# macOS
+.DS_Store
+__MACOSX/

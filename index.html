@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can &amp; Asaroğlu Hukuk — Bursa · İstanbul</title>
+<meta name="description" content="Bursa ve İstanbul'da iki ofisli hukuk bürosu. On beş uzmanlık alanında kurumsal vekillik ve bireysel uyuşmazlık temsili.">
+<meta name="theme-color" content="#f6f5f2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f6f5f2'/%3E%3Cpath d='M8 11h16M16 11v12M11 23h10M8 11l-3 5h6zM24 11l-3 5h6z' stroke='%23131619' stroke-width='1.6' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>
+document.documentElement.classList.add("js");
+try {
+  var q = new URLSearchParams(location.search).get("theme");
+  var t = (q === "dark" || q === "light") ? q : localStorage.getItem("theme");
+  if (t !== "light" && t !== "dark") {
+    t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  }
+  document.documentElement.dataset.theme = t;
+} catch (e) { document.documentElement.dataset.theme = "light"; }
+</script>
+</head>
+<body>
+
+<div class="progress" id="progress" aria-hidden="true"></div>
+<a class="skip" href="#main">İçeriğe geç</a>
+
+<header class="head" id="head">
+  <div class="wrap head__in">
+    <a class="brand" href="#main">
+      <span class="brand__name">Can &amp; Asaroğlu</span>
+      <span class="brand__sub">Hukuk Bürosu</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Ana menü">
+      <a href="#buro">Büro</a>
+      <a href="#hizmetler">Hizmetler</a>
+      <a href="#referans">Referanslar</a>
+      <a href="#sss">S.S.S.</a>
+      <a href="#adres">Adres</a>
+    </nav>
+    <div class="head__act">
+      <a class="head__tel" href="tel:+902242251562">0224 225 15 62</a>
+      <button class="theme" id="themeBtn" type="button" aria-label="Koyu temaya geç" aria-pressed="false">
+        <svg class="theme__sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.2 5.2l1.4 1.4M17.4 17.4l1.4 1.4M18.8 5.2l-1.4 1.4M6.6 17.4l-1.4 1.4"/></svg>
+        <svg class="theme__moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg>
+      </button>
+      <a class="btn btn--sm" href="#iletisim">Randevu</a>
+      <button class="burger" id="burger" type="button"
+              aria-expanded="false" aria-controls="nav" aria-label="Menüyü aç">
+        <svg class="burger__open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+        <svg class="burger__close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5.5 5.5l13 13M18.5 5.5l-13 13"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO · tam figür ============ -->
+  <section class="hero" id="giris" data-cam="hero">
+
+    <!-- 3B: Themis — masaüstünde sabit arka plan, mobilde hero paneli -->
+    <div class="stage" id="stage" aria-hidden="true">
+      <canvas id="themis"></canvas>
+    </div>
+
+    <div class="wrap hero__in">
+      <div class="hero__copy">
+        <h1 class="hero__title">Hukukun üstünlüğü,<br>güvenilir çözümler.</h1>
+        <p class="hero__lead">
+          Bursa ve İstanbul'da iki ofisli bir hukuk bürosu. Kurumsal vekillikten
+          bireysel uyuşmazlıklara, dosyayı tek elden ve şeffaf biçimde yürütüyoruz.
+        </p>
+        <div class="hero__acts">
+          <a class="btn" href="#iletisim">İlk görüşme talep et</a>
+          <a class="btn btn--line" href="#hizmetler">Faaliyet alanları</a>
+        </div>
+      </div>
+
+      <dl class="hero__facts">
+        <div><dt>Ofis</dt><dd>Bursa · İstanbul</dd></div>
+        <div><dt>Uzmanlık</dt><dd>On beş alan</dd></div>
+        <div><dt>Referans</dt><dd>Beş kurum</dd></div>
+      </dl>
+      <p class="hero__hint">Heykeli sürükleyin, terazisine dokunun</p>
+    </div>
+  </section>
+
+  <!-- ============ BÜRO · terazi ============ -->
+  <section class="sec" id="buro" data-cam="terazi">
+    <div class="wrap buro">
+      <div class="buro__head">
+        <h2 class="h2">Adalet terazisinde<br>hassas denge.</h2>
+      </div>
+      <div class="buro__text">
+        <p class="buro__lead">
+          Büromuz, kurulduğu günden bu yana “geciken adalet, adalet değildir”
+          ilkesiyle çalışır. Her dosyada aynı soruyu sorarız: müvekkil süreci
+          gerçekten anlıyor mu?
+        </p>
+      </div>
+      <div class="buro__principles">
+        <div class="principle">
+          <h3>Şeffaf süreç yönetimi</h3>
+          <p>Riskler, süreler ve masraflar baştan konuşulur; süreç boyunca yazılı olarak güncellenir.</p>
+        </div>
+        <div class="principle">
+          <h3>Ulaşılabilir avukatlar</h3>
+          <p>Dosyayı yürüten avukata doğrudan ulaşırsınız. Arada aracı yoktur.</p>
+        </div>
+        <div class="principle">
+          <h3>Tek dosya, iki şehir</h3>
+          <p>Bursa ve İstanbul ofisleri aynı dosya disipliniyle çalışır; iş bölümü görünür kalır.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HİZMETLER · baş ============ -->
+  <section class="sec" id="hizmetler" data-cam="bas">
+    <div class="wrap">
+      <div class="hiz__top">
+        <h2 class="h2">Faaliyet alanları</h2>
+        <p class="hiz__intro">
+          On beş alanda kurumsal vekillik ve bireysel temsil. Aradığınız alanı
+          yazarak listeyi daraltabilirsiniz.
+        </p>
+      </div>
+
+      <div class="search">
+        <label for="q">Alana göre ara</label>
+        <input id="q" type="search" placeholder="örn. icra, aile, marka" autocomplete="off" spellcheck="false">
+        <p class="search__count" id="qcount" aria-live="polite">15 alan gösteriliyor</p>
+      </div>
+
+      <ul class="areas" id="areas">
+        <li><h3>Ceza Hukuku</h3><p>Soruşturma ve kovuşturmada müdafilik, katılan vekilliği.</p></li>
+        <li><h3>Aile Hukuku</h3><p>Boşanma, velayet, nafaka ve mal rejimi uyuşmazlıkları.</p></li>
+        <li><h3>Ticaret Hukuku</h3><p>Şirket kuruluşu, birleşme, ticari sözleşme ve uyuşmazlık.</p></li>
+        <li><h3>İş Hukuku</h3><p>İşe iade, kıdem ve ihbar talepleri, işveren danışmanlığı.</p></li>
+        <li><h3>Gayrimenkul Hukuku</h3><p>Tapu, kat mülkiyeti, kira ve imar uyuşmazlıkları.</p></li>
+        <li><h3>İcra Hukuku</h3><p>Takip, itirazın iptali ve borç–alacak süreçlerinin yürütülmesi.</p></li>
+        <li><h3>Miras Hukuku</h3><p>Veraset, tenkis ve miras paylaşımı uyuşmazlıkları.</p></li>
+        <li><h3>İdare Hukuku</h3><p>İptal ve tam yargı davaları, idari başvurular.</p></li>
+        <li><h3>Bilişim Hukuku</h3><p>Veri koruma, e-ticaret ve dijital uyuşmazlıklar.</p></li>
+        <li><h3>Tüketici Hukuku</h3><p>Tüketici hakem heyeti ve mahkeme süreçleri.</p></li>
+        <li><h3>Sigorta Hukuku</h3><p>Tazminat talepleri ve rücu davaları.</p></li>
+        <li><h3>Fikri Mülkiyet</h3><p>Marka, patent ve eser haklarının korunması.</p></li>
+        <li><h3>Sağlık Hukuku</h3><p>Malpraktis ve sağlık kuruluşu danışmanlığı.</p></li>
+        <li><h3>Sözleşmeler</h3><p>Sözleşme hazırlığı, incelemesi ve yeniden düzenlenmesi.</p></li>
+        <li><h3>Yabancılar Hukuku</h3><p>İkamet, vatandaşlık ve yabancı yatırım işlemleri.</p></li>
+      </ul>
+      <p class="areas__empty" id="qempty" hidden>Aradığınız alan listede yok. Konunuzu bize yazın, yönlendirelim.</p>
+    </div>
+  </section>
+
+  <!-- ============ REFERANS · kılıç ============ -->
+  <section class="sec" id="referans" data-cam="kilic">
+    <div class="wrap ref">
+      <div class="ref__main">
+        <h2 class="h2 ref__h">Birlikte çalıştığımız<br>kurumlar</h2>
+
+        <ul class="ref__list" id="reflist">
+          <li><button type="button" class="ref__name" data-ref="0">TTNET</button></li>
+          <li><button type="button" class="ref__name" data-ref="1">Türk Telekom</button></li>
+          <li><button type="button" class="ref__name" data-ref="2">TT Mobil İletişim</button></li>
+          <li><button type="button" class="ref__name" data-ref="3">Weavers Tekstil</button></li>
+          <li><button type="button" class="ref__name" data-ref="4">Anlayış Medya</button></li>
+        </ul>
+
+        <figure class="ref__plate" id="refplate" aria-hidden="true">
+          <img src="assets/img/refs/ttnet.jpg" alt="" data-plate="0" class="is-on">
+          <img src="assets/img/refs/turktelekom.jpg" alt="" data-plate="1" loading="lazy">
+          <img src="assets/img/refs/turk_telekom_mobile.jpg" alt="" data-plate="2" loading="lazy">
+          <img src="assets/img/refs/weavers.jpg" alt="" data-plate="3" loading="lazy">
+          <img src="assets/img/refs/sehirmedya.jpg" alt="" data-plate="4" loading="lazy">
+        </figure>
+        <p class="ref__note">İsimlerin üzerine gelin; kurumun işareti görünür.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HAKKIMIZDA · tam figür ============ -->
+  <section class="sec" id="hakkimizda" data-cam="end">
+    <div class="wrap about">
+      <div class="about__lede">
+        <h2 class="h2">İki şehir,<br>tek dosya.</h2>
+        <p>
+          Can &amp; Asaroğlu, Bursa ve İstanbul'da iki ofisle çalışan bir hukuk
+          bürosudur. Kurumsal vekillikten bireysel uyuşmazlığa, her dosyayı tek
+          elden yürütür; müvekkilin süreci anlamasını işin parçası sayarız.
+        </p>
+        <p>
+          Bir dosyayı üstlenmeden önce kapsamı, riskleri ve takvimi açıkça
+          konuşuruz. Süreç boyunca aynı avukat dosyada kalır; iki şehir arasındaki
+          iş bölümü müvekkile görünür kalır.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SSS ============ -->
+  <section class="sec sec--solid" id="sss">
+    <div class="wrap faq">
+      <h2 class="h2 faq__h">Sık sorulan sorular</h2>
+      <div class="faq__rows">
+        <div class="faq__row">
+          <h3>İlk görüşme nasıl yapılır?</h3>
+          <p>Telefonla ya da e-postayla randevu alınır. İlk görüşmede dosyanın konusu, kapsamı ve izlenecek yol konuşulur; hangi belgelerin gerektiği bu görüşmede netleşir.</p>
+        </div>
+        <div class="faq__row">
+          <h3>Ücret nasıl belirlenir?</h3>
+          <p>Ücret, dosyanın kapsamına ve harcanacak emeğe göre belirlenir ve baştan yazılı olarak bildirilir. Yargı harç ve masrafları ayrıca ve açıkça gösterilir.</p>
+        </div>
+        <div class="faq__row">
+          <h3>Dosyamı hangi avukat yürütür?</h3>
+          <p>Dosya, ilk görüşmeyi yapan avukat tarafından yürütülür. İki ofis arasında iş bölümü gerektiğinde müvekkil durumdan haberdar edilir.</p>
+        </div>
+        <div class="faq__row">
+          <h3>Bilgilerim gizli kalır mı?</h3>
+          <p>Sır saklama mesleğin temel ilkesidir. Dosya bilgileri yalnızca ilgili avukatlar ve zorunlu hâllerde yetkili mercilerle paylaşılır.</p>
+        </div>
+        <div class="faq__row">
+          <h3>Hangi ofisten hizmet almalıyım?</h3>
+          <p>Dosyanın niteliğine ve bulunduğunuz şehre göre ofis belirlenir. Bursa ve İstanbul ofisleri birlikte çalışır; gerekli hâllerde dosya iki şehirde de takip edilir.</p>
+        </div>
+        <div class="faq__row">
+          <h3>Davalar ne kadar sürer?</h3>
+          <p>Süre, uyuşmazlığın türüne, mahkemenin iş yüküne ve dosyanın seyrine göre değişir. Gerçekçi bir takvim ilk görüşmede paylaşılır.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ İLETİŞİM ============ -->
+  <section class="sec contact" id="iletisim">
+    <div class="wrap contact__grid">
+      <div class="contact__side">
+        <h2 class="h2">Dosyanızı<br>birlikte açalım.</h2>
+        <p class="contact__lead">
+          Konuyu kısaca anlatın; uygun ofisten size dönelim. İlk görüşme için
+          belgeleri önceden göndermeniz gerekmez.
+        </p>
+        <p class="contact__direct">
+          <a href="tel:+902242251562">0224 225 15 62</a>
+          <a href="mailto:info@asaroglucan.av.tr">info@asaroglucan.av.tr</a>
+        </p>
+        <p class="contact__hours">Hafta içi 09.00–18.00 · genellikle aynı gün dönüş</p>
+        <a class="contact__addrlink" href="#adres">Adres bilgileri</a>
+      </div>
+
+      <form class="form" id="form" novalidate>
+        <div class="field">
+          <label for="f-name">Ad Soyad</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="f-phone">Telefon</label>
+          <input id="f-phone" name="phone" type="tel" autocomplete="tel" required>
+        </div>
+        <div class="field">
+          <label for="f-subject">Konu</label>
+          <select id="f-subject" name="subject" required>
+            <option value="" selected disabled>Bir alan seçin</option>
+            <option>Ceza Hukuku</option>
+            <option>Aile Hukuku</option>
+            <option>Ticaret Hukuku</option>
+            <option>İş Hukuku</option>
+            <option>Gayrimenkul Hukuku</option>
+            <option>İcra Hukuku</option>
+            <option>Miras Hukuku</option>
+            <option>İdare Hukuku</option>
+            <option>Bilişim Hukuku</option>
+            <option>Tüketici Hukuku</option>
+            <option>Sigorta Hukuku</option>
+            <option>Fikri Mülkiyet</option>
+            <option>Sağlık Hukuku</option>
+            <option>Sözleşmeler</option>
+            <option>Yabancılar Hukuku</option>
+          </select>
+        </div>
+        <div class="field field--wide">
+          <label for="f-msg">Mesaj</label>
+          <textarea id="f-msg" name="message" rows="4" required></textarea>
+        </div>
+        <div class="form__foot">
+          <button class="btn" type="submit">Gönder</button>
+          <p class="form__note">Gönder'e bastığınızda e-posta uygulamanız hazır bir mesajla açılır.</p>
+        </div>
+        <p class="form__status" id="fstatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ ADRES & İLETİŞİM (sayfanın en altı) ============ -->
+  <section class="addr" id="adres">
+    <div class="wrap">
+      <div class="addr__head">
+        <h2 class="h2">Adres &amp; iletişim</h2>
+        <p class="addr__lead">
+          İki ofis, tek dosya. Randevu için telefon ya da e-posta yeterli;
+          görüşmeyi bulunduğunuz şehirdeki ofiste planlıyoruz.
+        </p>
+      </div>
+
+      <div class="addr__grid">
+        <article class="addr__card addr__card--map">
+          <h3>Bursa</h3>
+          <address>Konak Mah. Lefkoşe Cad. No:14<br>D:2, Nilüfer / Bursa</address>
+          <a class="addr__map"
+             href="https://www.google.com/maps/search/?api=1&amp;query=Konak%20Mah.%20Lefko%C5%9Fe%20Cad.%20No%3A14%20Nil%C3%BCfer%20Bursa"
+             target="_blank" rel="noopener">
+            <svg class="addr__pin" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 21s7-5.2 7-11a7 7 0 1 0-14 0c0 5.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.4"/></svg>
+            <span>Google Haritalar'da aç<small>Yol tarifi al</small></span>
+          </a>
+        </article>
+
+        <article class="addr__card">
+          <h3>İstanbul</h3>
+          <address>Gayrettepe Mah. Vefabey Sok. No:9<br>A Blok Kat:13 D:26, Beşiktaş</address>
+          <a class="addr__map addr__map--plain"
+             href="https://www.google.com/maps/search/?api=1&amp;query=Gayrettepe%20Mah.%20Vefabey%20Sok.%20No%3A9%20Be%C5%9Fikta%C5%9F%20%C4%B0stanbul"
+             target="_blank" rel="noopener">
+            <svg class="addr__pin" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 21s7-5.2 7-11a7 7 0 1 0-14 0c0 5.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.4"/></svg>
+            <span>Google Haritalar'da aç<small>Yol tarifi al</small></span>
+          </a>
+        </article>
+
+        <article class="addr__card">
+          <h3>İletişim</h3>
+          <p class="addr__contact">
+            <a href="tel:+902242251562">0224 225 15 62</a>
+            <a href="mailto:info@asaroglucan.av.tr">info@asaroglucan.av.tr</a>
+          </p>
+          <p class="addr__hours">Hafta içi 09.00–18.00<br>Genellikle aynı gün dönüş</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <p class="foot__name">Can &amp; Asaroğlu</p>
+    <div class="foot__meta">
+      <p>Bursa · İstanbul<br>Hukuk Bürosu</p>
+      <nav class="foot__nav" aria-label="Alt menü">
+        <a href="#buro">Büro</a>
+        <a href="#hizmetler">Hizmetler</a>
+        <a href="#referans">Referanslar</a>
+        <a href="#adres">Adres</a>
+      </nav>
+    </div>
+    <p class="foot__note">© 2026 Can &amp; Asaroğlu Hukuk Bürosu · 3B heykel: büronun Themis taraması</p>
+  </div>
+</footer>
+
+<script type="importmap">
+{ "imports": { "three": "./assets/vendor/three.module.js" } }
+</script>
+<script type="module" src="assets/js/main.js"></script>
+<script type="module" src="assets/js/themis.js"></script>
+</body>
+</html>
