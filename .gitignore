@@ -4,6 +4,7 @@
 # Yerel sunucu başlatıcı
 Baslat.command
 
-# macOS
+# macOS / arşiv
 .DS_Store
 __MACOSX/
+*.zip
